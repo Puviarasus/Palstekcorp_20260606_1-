@@ -1,0 +1,6 @@
+{
+  "version": 3,
+  "sources": [],
+  "sections": [
+    {"offset": {"line": 1, "column": 0}, "map": {"version":3,"sources":["file:///C:/Users/puvia_8h9d7wl/OneDrive/Documents/Palstekcorp/styles/globals.css"],"sourcesContent":["*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}\n:root{\n  --blue:#1558d6;\n  --blue2:#1a6cff;\n  --maroon:#9b2335;\n  --maroon2:#b52a3e;\n  --maroon-light:#f9edef;\n  --maroon-mid:#f0d0d5;\n  --navy:#0b1e3d;\n  --text:#1a2540;\n  --muted:#4a5e7a;\n  --muted2:#8a9ab8;\n  --white:#ffffff;\n  --bg:#f7f0f1;\n  --surface:#f2e8ea;\n  --border:#e8d0d4;\n  --border2:#d4a8b0;\n  --serif:'DM Serif Display',serif;\n  --sans:'Outfit',sans-serif;\n}\nhtml{font-family:var(--sans);background:var(--bg);color:var(--text);scroll-behavior:smooth}\na{text-decoration:none;color:inherit}\nimg{display:block;max-width:100%}\n::-webkit-scrollbar{width:6px}\n::-webkit-scrollbar-track{background:var(--bg)}\n::-webkit-scrollbar-thumb{background:var(--maroon);border-radius:3px}\n"],"names":[],"mappings":"AAAA;;;;;;AACA;;;;;;;;;;;;;;;;;;;;AAmBA;;;;;;;AACA;;;;;AACA;;;;;AACA;;;;AACA;;;;AACA"}}]
+}

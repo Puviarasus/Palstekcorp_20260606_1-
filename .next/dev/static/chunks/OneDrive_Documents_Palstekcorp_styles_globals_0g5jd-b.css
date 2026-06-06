@@ -1,0 +1,58 @@
+/* [project]/OneDrive/Documents/Palstekcorp/styles/globals.css [client] (css) */
+*, :before, :after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+:root {
+  --blue: #1558d6;
+  --blue2: #1a6cff;
+  --maroon: #9b2335;
+  --maroon2: #b52a3e;
+  --maroon-light: #f9edef;
+  --maroon-mid: #f0d0d5;
+  --navy: #0b1e3d;
+  --text: #1a2540;
+  --muted: #4a5e7a;
+  --muted2: #8a9ab8;
+  --white: #fff;
+  --bg: #f7f0f1;
+  --surface: #f2e8ea;
+  --border: #e8d0d4;
+  --border2: #d4a8b0;
+  --serif: "DM Serif Display",serif;
+  --sans: "Outfit",sans-serif;
+}
+
+html {
+  font-family: var(--sans);
+  background: var(--bg);
+  color: var(--text);
+  scroll-behavior: smooth;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+img {
+  max-width: 100%;
+  display: block;
+}
+
+::-webkit-scrollbar {
+  width: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: var(--bg);
+}
+
+::-webkit-scrollbar-thumb {
+  background: var(--maroon);
+  border-radius: 3px;
+}
+
+/*# sourceMappingURL=OneDrive_Documents_Palstekcorp_styles_globals_0g5jd-b.css.map*/
