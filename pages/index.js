@@ -43,16 +43,22 @@ export default function Home() {
     e.preventDefault()
     setSending(true)
     setStatus('')
-    const data = new FormData()
-    Object.entries(form).forEach(([k,v]) => data.append(k, v))
-    data.append('access_key', 'YOUR_WEB3FORMS_ACCESS_KEY')
-    data.append('subject', 'New enquiry from Palstek Corp website')
-    data.append('from_name', 'Palstek Corp Website')
     try {
-      const res = await fetch('https://api.web3forms.com/submit', { method:'POST', body:data })
+      const res = await fetch('/api/contact', {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify(form)
+      })
       const json = await res.json()
-      setStatus(json.success ? 'success' : 'error')
-    } catch { setStatus('error') }
+      if (json.success) {
+        setStatus('success')
+        setForm({ first_name:'', last_name:'', email:'', company:'', service:'', message:'' })
+      } else {
+        setStatus('error')
+      }
+    } catch {
+      setStatus('error')
+    }
     setSending(false)
   }
 
